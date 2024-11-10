@@ -8,6 +8,7 @@
 */targetConfigs
 */.launches
 */.settings
+*.clangd
 
 # Rest of file built from the great GitHub repo:
 # https://github.com/github/gitignore/
